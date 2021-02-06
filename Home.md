@@ -1,4 +1,4 @@
-Bienvenidos al sitio de comentarios y desarrollo de SACC 2 para Mutual Capacitación
+## Bienvenidos al sitio de comentarios y desarrollo de SACC 2 para Mutual Capacitación
 
 ***
 
