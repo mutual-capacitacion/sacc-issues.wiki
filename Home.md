@@ -3,6 +3,6 @@
 Para reportar un error/solicitud, vaya a la sección [isuues](https://github.com/mutual-capacitacion/sacc-issues/issues)
 
 Al ingresar un reporte, por favor indique: 
-- los pasos para reproducir el error
-- la dirección (url donde se presenta)
-- si es posible, incluya una captura de pantalla completa.
+- Los pasos para reproducir el error
+- La dirección (url donde se presenta)
+- De ser posible, incluya una captura de pantalla completa.
