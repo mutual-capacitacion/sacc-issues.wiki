@@ -1,6 +1,6 @@
 ## Bienvenidos al sitio de comentarios y desarrollo de SACC 2 para Mutual Capacitación
 
-Para reportar un error/solicitud, vaya a la sección [isuues](https://github.com/mutual-capacitacion/sacc-issues/issues)
+Para reportar un error/solicitud, vaya a la sección [isuues](https://github.com/mutual-capacitacion/sacc-issues/issues), si es la primera vez que usa este sitio deberá crear una cuenta de usuario.
 
 Al ingresar un reporte, por favor indique: 
 - Los pasos para reproducir el error
